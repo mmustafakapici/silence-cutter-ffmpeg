@@ -1,0 +1,5 @@
+av
+numpy
+tqdm
+PyQt5
+pyqtgraph
